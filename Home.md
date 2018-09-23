@@ -1,4 +1,4 @@
-Engineering Exploration Course Project
+# Engineering Exploration Course Project
 
 Team number 7
 
