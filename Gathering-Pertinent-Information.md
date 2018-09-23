@@ -1,16 +1,21 @@
 # Engineering Exploration Course Project
 
-Team number 7
+## Team number:- 7
 
-Need Statement:- “Wall Artist”
+## Need Statement:- “Wall Artist”
 
-Designers:-
-•	Kausthuba C
-•	Sneha .G. Kurdekar
-•	Dhanush Patankar
+## Designers:-
+
+### •	Kausthuba C
+
+### •	Sneha.G. Kurdekar
+
+### •	Dhanush.S.Patankar
 
 
-Clients:- AB
+
+
+## Clients:- AB
 
 
 
@@ -107,6 +112,14 @@ The construction of the automatic wall painting robot consists of two main parts
                This is the device which paints the wall. It works on the principle “Engines now a days use extremely fast valves to spray fuel to combustion chamber “.  In the similar manner the gun paints the wall. These airless spray guns operate when connected to a high pump with required pressure to atomize the coating on wall.
 
 ![mm](https://www.spraydirect.co.uk/acatalog/devilbiss-advance-hd-conventional-spray-gun-pressure-feed-ADV-P-CONV.jpg)
+
+
+|sl no.|Electronic components|Mechanical components|Mechanism\Working principle identified|
+|:----:|:-------------------:|:-------------------:|:------------------------------------:|
+|1|DC motor|Spray gun|Engine valves|
+|2|Integrated circuits|Frame stand|Chasis of machine|
+|3|Control unit|Sprocket|Linkage mechanism|
+
 
 
 ### Expertise of different branches involved
