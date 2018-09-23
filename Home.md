@@ -67,9 +67,114 @@ The AxiDraw V3 is a simple, modern, and precise pen plotter, capable of writing 
 6.	mechatronics.com
 7.	engineersgarage.com
 
+## Working Principle
+This automatic wall painting robot is not designed using complicated components. This robot is simple and portable. The robot is designed using few steels, conveyor shaft, spray gun and a controller unit to control the entire operation of the robot. This robot is compact because of high speed and pressure capabilities they have. They also have a very small weight to power output ratio and predictable performance i.e. losses are minimum due to less number of moving parts and so gives expected performance. Due to elegant and simple control systems it can control noise vibration and does silent operation and no vibration is produced. It has longer life, flexibility and it is efficient and dependable, and the installation is simple and the maintenance is also easy. Some of the conditions that have to be considered while using this robot is that the system is operates in pneumatics, so it needs air tank or compressor and the electric shock is always there, which makes the machines ugly and dust and dirt are adhering to them. The life of the parts like seals, packing and gaskets etc., are very short but, they are essential to prevent leakage so that the system becomes costlier.
+The construction of the automatic wall painting robot consists of two main parts. They are
+
+1.Mobile platform:
+ 
+•Frame stand and Wheel: - The frame stand is the steel welded in such a way that it can carry the equipment . The frame stand is connected to wheels for the portability of the machine 
+
+![mm](http://www.rroij.com/articles-images/IJIRSET-644-g002.gif)
+
+
+
+•Linkage mechanism: - This is the mechanism needed for the movement of  Airless spray device  on the wall for painting purpose.
+
+![mm](https://i.ytimg.com/vi/Rz8SENb2o0s/hqdefault.jpg)
+
+•	DC motor :- This is the device which helps in functioning of linkage mechanism
+
+
+•	Battery:-  This is the device which gives the power supply for  the working of machine
+
+•	Control unit: - The overall functioning of the machine is controlled by the control unit. It consists of IC chips and other components related to hardware and electronics.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Air assisted airless spray guns:-
+               This is the device which paints the wall. It works on the principle “Engines now a days use extremely fast valves to spray fuel to combustion chamber “.  In the similar manner the gun paints the wall. These airless spray guns operate when connected to a high pump with required pressure to atomize the coating on wall.
+
+![mm](https://www.spraydirect.co.uk/acatalog/devilbiss-advance-hd-conventional-spray-gun-pressure-feed-ADV-P-CONV.jpg)
+
+
+### Expertise of different branches involved
+
+•	Mechanical engineering
+
+•	Automation and robotics engineer
+
+•	Computer science engineer
+
+•	Electrical and electronics engineer
+
+## Direct solution to problem
+
+1. Ultimate professional paint spray :-
+
+This is the fabulous paint spaying machine that helps in beautifully painting the home walls. This machine is designed by Globalepartner company . This machine has got a portable power pack 650 watt motor that helps in painting different surfaces. It is easy to use and delivers great results without creating any mess. The simply one touch operation of this device allows you to paint your home on your own and saves money. 
+ 
+Features and Details
+
+•	Portable and light weight 
+
+•	Simple one touch operation
+ 
+•	Size : 37cm x 27cm x 21cm
+ 
+•	The cost of this product is Rs 1350/-
+
+•	DIY very easy and convenient to use
+
+
+![mm](https://images.homedepot-static.com/productImages/d2d05e95-7758-4880-8d10-fa5bbe2f0d4d/svn/graco-airless-paint-sprayers-17g178-64_1000.jpg)
+
+2.  Spray painting equipment :-
+
+This is the automatic wall painting machine developed by LOKPAL INDUSTRIES, NOIDA . This machine paints interior and external walls of the building construction, home decoration projects, the new luxury hotel renovation , steel anti corrosion , wood preservation, road line painting.
+
+![mm](https://5.imimg.com/data5/DL/KY/MY-4990267/coating-spray-equipment-500x500.jpg)
+
+## Cost Estimation for the machine
+
+Looking at the market quality, efficiency, built quality and user friendliness of the product the machine would cost around 2000 to 4000 Rupees.
+
+## References
+
+•	PDF by P Keerthana, K Jeevitha, N Naveena, G Indira, S Jaya,
+Student, Department of electronics and communication engineering, KS Rangasamy College of  Technology, Tiruchingode, TamilNadu, India.
+
+•	https://en.m.wikipedia.org/wiki/sprayprinter, by  Anonymous writer.
+
+•	https://en.m.wikipedia.org, by Kawasaki Industries, Japan.
+
+•	https://www.geeky-gadgets.com, by MIT Prof. Carlo Ratti.
+
+•	https://axidraw.com, Joint project of Evil Mad Scientist Laboratories and IJ instruments limited.
+
+•	https://sprayprinter.com, by Spray print company, Estonia.
+
+•	https://amazon.com, by Lokpal  industries.
+
 
 
 ***
+
+
+
+
+
 
                                       
 
