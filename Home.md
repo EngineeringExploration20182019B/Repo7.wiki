@@ -41,8 +41,34 @@ The following are the existing solutions for the problems:-
 
 The KJ134is a wall mounted robot with 7 axes developed by   Kawasaki. It is suitable for painting inner and outer bodies of automobiles in an explosion-proof environment. It can handle a payload of wrist 15 kg, arm 25 kg with a horizontal reach of 3100 mm with a maximum painting speed of 1500 mm/s.
 
-## 2. Scribed Vertical Wall Drawing Robot: 
+### 2. Scribed Vertical Wall Drawing Robot
 ![Scribit Vertical Wall Drawing Robot [2]](https://img.newatlas.com/scribit-6.png?auto=format%2Ccompress&ch=Width%2CDPR&fit=crop&h=347&q=60&rect=0%2C107%2C1727%2C972&w=616&s=c8258613789bb50d5f9d637ab3fb6e74)
+
+Scribit is a new wall hanging robot that is capable of drawing almost anything of in a selection of colours using write and erase pens. Created by MIT Prof Carlo Ratti the small writing robot is capable of drawing images and text on any vertical surface.
+
+### 3. The Axidraw V3
+![mm](https://i1.wp.com/makezine.com/wp-content/uploads/2016/03/AxiDraw.jpg?w=920&ssl=1)
+
+The AxiDraw V3 is a simple, modern, and precise pen plotter, capable of writing or drawing on almost any flat surface. It can write with fountain pens, permanent markers, and a variety of other writing implement. AxiDraw is a joint project of  Evil Mad Scientist Laboratories and IJ Instruments Ltd. 
+
+### 4. Albert- The Spray printer
+![zzz](https://image.nj.com/home/njo-media/width960/img/essex_impact/photo/2018/09/21/-033-mural-robotjpg-ff18c3f3df060dd7.jpg)
+
+
+
+
+
+## Referred Web pages for DIY Projects on Wall Painting Machine
+1.	sprayprinters.com
+2.	globalepartners.com
+3.	youtu.be/UmLWUuH0vbU
+4.	youtu.be/daWU20h_xlg
+5.	indiamart.com
+6.	mechatronics.com
+7.	engineersgarage.com
+
+
+
 ***
 
                                       
