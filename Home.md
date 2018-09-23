@@ -33,7 +33,7 @@ been proposed. Above all these the interior wall painting has shared little in r
 
 ## Historical Benchmarks
 
-                In the early 1880’s spraying paint with compressed air was used on the southern pacific railways. In 1887 a wholesale store in Chicago developed a hand pumped spraying machine to apply whitewash to the subbasement walls of the store.  Subsequently in 1929, Edward Seymour developed a type of spray painting that could be delivered via a compressed aerosol in a can.
+                In the early 1880’s spraying paint with compressed air was used on the southern pacific railways. In 1887 a wholesale store in Chicago developed a hand pumped spraying machine to apply whitewash to the subbasement walls of the store.Subsequently in 1929, Edward Seymour developed a type of spray painting that could be delivered via a compressed aerosol in a can.
 
 
 
