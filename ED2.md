@@ -1,0 +1,2 @@
+# Problem Definition
+Design a machine for wall painting which reduces human work on scaffolds, reduces manpower thereby ensuring human safety and good quality painting. The machine should cost around 2000-4000 Rupees. The weight of machine should not exceed 5 kilograms and it should be able to paint on the wall at least to a height of 1 meter. The machine should be portable and function automatically. it should be cost effective.
