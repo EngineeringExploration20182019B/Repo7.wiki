@@ -16,6 +16,8 @@ Design a machine for wall painting which reduces human work on scaffolds, reduce
 
 
 ##  GLASS BOX
+![glass box](https://user-images.githubusercontent.com/42487496/49502244-b0d1ed80-f89a-11e8-8011-65cb3d41ff69.PNG)
+
 
 ## Concept 1
 ![c1](https://user-images.githubusercontent.com/42487496/49490407-e9ab9b80-f875-11e8-91ab-d492f8f29a84.PNG)
