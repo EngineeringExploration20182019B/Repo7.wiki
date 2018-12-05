@@ -1,7 +1,7 @@
 # Problem Definition
 Design a machine for wall painting which reduces human work on scaffolds, reduces manpower thereby ensuring human safety and good quality painting. The machine should cost around 2000-4000 Rupees. The weight of machine should not exceed 5 kilograms and it should be able to paint on the wall at least to a height of 1 meter. The machine should be portable and function automatically. it should be cost effective.
 
-# Use Case Diagram
+## Use Case Diagram
 
 ![1mm](https://user-images.githubusercontent.com/42487496/49462580-6d389e80-f81c-11e8-9add-844a479f20b3.PNG)
 
@@ -11,8 +11,11 @@ Design a machine for wall painting which reduces human work on scaffolds, reduce
 |2. Selection of pattern|Display the list of patterns, Selection of patterns|
 |3. Refilling of pattern|Paint should be refilled and indication should be given that paint is refilled|
 
-# BLACK BOX
-# GLASS BOX
+##  BLACK BOX
+![black box](https://user-images.githubusercontent.com/42487496/49497204-d86e8900-f88d-11e8-8d6d-bf16a5072c65.PNG)
+
+
+##  GLASS BOX
 
 ## Concept 1
 ![c1](https://user-images.githubusercontent.com/42487496/49490407-e9ab9b80-f875-11e8-91ab-d492f8f29a84.PNG)
