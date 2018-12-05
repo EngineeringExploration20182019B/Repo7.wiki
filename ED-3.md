@@ -11,5 +11,7 @@
 |Total	|	|+5|	-4	|-5|
 
 ## Creation of Functional Structure
+![functn structure](https://user-images.githubusercontent.com/42487496/49494281-1d41f200-f885-11e8-8a0b-df6c67be72f6.PNG)
+
 
 
