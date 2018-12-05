@@ -12,5 +12,6 @@ Design a machine for wall painting which reduces human work on scaffolds, reduce
 |3. Refilling of pattern|Paint should be refilled and indication should be given that paint is refilled|
 
 ## Concept 1
+![c1](https://user-images.githubusercontent.com/42487496/49490407-e9ab9b80-f875-11e8-91ab-d492f8f29a84.PNG)
 
-
+## Concept 2
