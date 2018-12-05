@@ -13,5 +13,8 @@
 ## Creation of Functional Structure
 ![functn structure](https://user-images.githubusercontent.com/42487496/49494281-1d41f200-f885-11e8-8a0b-df6c67be72f6.PNG)
 
+## Clustruning associated functions and sub functions into module chunks 
+![2pd](https://user-images.githubusercontent.com/42487496/49494524-ecae8800-f885-11e8-9c5c-a1052a27d0ad.PNG)
+
 
 
