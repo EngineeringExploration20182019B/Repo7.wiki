@@ -5,3 +5,12 @@ Design a machine for wall painting which reduces human work on scaffolds, reduce
 
 ![1mm](https://user-images.githubusercontent.com/42487496/49462580-6d389e80-f81c-11e8-9add-844a479f20b3.PNG)
 
+|Usercase|Subfunctions|
+|:--------|:----------|
+|1. Selection of operation|Selection of operation by user, Display of selected operation|
+|2. Selection of pattern|Display the list of patterns, Selection of patterns|
+|3. Refilling of pattern|Paint should be refilled and indication should be given that paint is refilled|
+
+## Concept 1
+
+
