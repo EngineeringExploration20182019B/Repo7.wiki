@@ -16,5 +16,8 @@
 ## Clustruning associated functions and sub functions into module chunks 
 ![2pd](https://user-images.githubusercontent.com/42487496/49494524-ecae8800-f885-11e8-9c5c-a1052a27d0ad.PNG)
 
+## Geometric Layout
+![c2](https://user-images.githubusercontent.com/42487496/49494896-3ba8ed00-f887-11e8-9b4f-ca7828b8171a.PNG)
 
+## Component Hierarchy
 
