@@ -18,4 +18,6 @@ Design a machine for wall painting which reduces human work on scaffolds, reduce
 ![c2](https://user-images.githubusercontent.com/42487496/49490648-ebc22a00-f876-11e8-80ff-aa19e0543f9c.PNG)
 
 ## Concept 3
+![c3](https://user-images.githubusercontent.com/42487496/49490682-19a76e80-f877-11e8-9ff6-9e97bc9c8193.PNG)
+
 
