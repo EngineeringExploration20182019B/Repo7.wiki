@@ -20,4 +20,5 @@
 ![c2](https://user-images.githubusercontent.com/42487496/49494896-3ba8ed00-f887-11e8-9b4f-ca7828b8171a.PNG)
 
 ## Component Hierarchy
+![comphireee](https://user-images.githubusercontent.com/42487496/49495241-5def3a80-f888-11e8-86ec-bc5b405b42d4.PNG)
 
